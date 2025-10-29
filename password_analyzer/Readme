@@ -1,0 +1,21 @@
+Password Strength Analyzer using Python
+
+📘 Overview
+The Password Strength Analyzer is a Python-based project that helps users evaluate how strong or weak their passwords are.
+It analyzes passwords using various security criteria such as length, uppercase and lowercase letters, digits, and special characters.
+The program then provides a strength rating and helpful suggestions to improve weak passwords.
+
+⚙️ Technologies Used
+Python 3
+Regular Expressions (re module) for pattern checking
+
+🎯 Objective
+The main objective of this project is to help users understand password security by analyzing password components and giving real-time feedback.
+It demonstrates how Python can be used to assess and improve data security practices.
+
+🚀 Features
+Checks password length, uppercase, lowercase, digits, and special symbols
+Displays overall strength level (Weak / Moderate / Strong)
+Provides suggestions for improvement
+Works entirely in the terminal, no extra setup required
+Simple and beginner-friendly

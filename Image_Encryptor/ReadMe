@@ -1,0 +1,21 @@
+Image Encryption and Decryption using Python
+
+📘 Overview
+The Image Encryption and Decryption project is a simple yet powerful Python application that allows users to encrypt and decrypt images using an encryption key.
+It uses pixel manipulation and the XOR operation to convert a normal image into an unreadable form and then decrypts it back to the original image using the same key.
+
+⚙️ Technologies Used
+Python 3
+Pillow (PIL) – for handling images
+NumPy – for numerical operations on image pixels
+
+🧩 Features
+Simple and user-friendly command-line interface.
+Works with any image format (PNG, JPG, JPEG, etc.).
+Uses XOR-based logic for encryption and decryption.
+Requires the same key to restore the original image.
+
+📄 Future Enhancements
+Add GUI using Tkinter for better user experience.
+Implement advanced encryption algorithms (AES or RSA).
+Allow multiple image selection for batch encryption.

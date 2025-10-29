@@ -1,0 +1,63 @@
+🧩 Text Encryption Project using Python
+📘 Overview
+
+The Text Encryption Project is a Python-based program designed to protect sensitive information by converting readable text (plain text) into unreadable text (cipher text).
+It helps users encrypt and decrypt data using three different techniques — AES (Fernet), Caesar Cipher, and Base64 Encoding.
+
+⚙️ Technologies Used
+
+Python 3
+cryptography (Fernet) – for AES encryption
+base64 – for encoding text
+string – for Caesar Cipher logic
+
+🎯 Objectives
+
+Understand how encryption and decryption work in cybersecurity.
+Learn to use Python libraries for secure data handling.
+Implement multiple encryption algorithms in a single project.
+
+🚀 Features
+Supports three encryption methods (AES, Caesar Cipher, Base64).
+Can encrypt and decrypt text instantly.
+Simple and interactive menu-based system.
+Demonstrates both modern and classical encryption techniques.
+Perfect for beginners and academic projects.
+
+🧠 Working Process
+
+Run the program.
+
+Choose one encryption method:
+AES (Fernet): Uses a unique secret key to encrypt and decrypt text.
+Caesar Cipher: Shifts each letter by a fixed number of positions.
+Base64: Converts text into encoded format for secure transfer.
+Enter the text to be encrypted.
+View the encrypted and decrypted outputs on screen.
+
+💻 Example Output
+==============================
+   TEXT ENCRYPTION TOOL
+==============================
+
+1. AES (Fernet)
+2. Caesar Cipher
+3. Base64 Encoding
+
+Enter your choice (1/2/3): 1
+Enter the text to encrypt: hello 
+
+--- AES Encryption ---
+Encryption Key: r5McZqgImE6yejEClQaxTCEz0KBiYwaoGb8HzWkHqkI=
+Encrypted Text: gAAAAABnDDqK...
+Decrypted Text: hello 
+Encryption and Decryption process completed successfully!
+
+📦 How to Run the Project
+
+Open your folder in VS Code.
+Install the required dependency (only once):
+pip install cryptography
+Save the file as text_encryption.py.
+Run the program using:
+python text_encryption.py
